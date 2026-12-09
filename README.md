@@ -4,7 +4,7 @@
 >
 > 📅 **Dec 9, 2026 → Jan 13, 2027** · 30 study days + 5 review days + 1 final day
 
-![Progress](https://img.shields.io/badge/progress-0%2F36_days-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
+![Progress](https://img.shields.io/badge/progress-1%2F36_days-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
 
 ## 📌 Rules
 
