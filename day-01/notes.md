@@ -1,50 +1,50 @@
-# 📒 Day 01 · Notes
+# 📒 1-kun · Konspekt
 
-**Lessons:** Section 1 (Welcome) + Section 2 (JavaScript Fundamentals – Part 1), up to *Strings and Template Literals*
+**Darslar:** 1-bo'lim (Welcome) + 2-bo'lim (JavaScript Fundamentals – Part 1), *Strings and Template Literals* darsigacha
 
-## 🧠 Key ideas
+## 🧠 Asosiy g'oyalar
 
-### What is JavaScript?
-- A high-level, dynamic language that runs in the browser and on the server (Node.js).
-- HTML = content, CSS = style, JS = behavior.
-- Linked to HTML with `<script src="script.js"></script>` at the end of `<body>`.
+### JavaScript nima?
+- Yuqori darajali, dinamik til: brauzerda ham, serverda ham (Node.js) ishlaydi.
+- HTML — mazmun, CSS — ko'rinish, JS — xatti-harakat.
+- HTML'ga `<body>` oxirida `<script src="script.js"></script>` bilan ulanadi.
 
-### Values and variables
-- A **value** is a piece of data; a **variable** is a named box that stores it.
-- Names: `camelCase`, can't start with a number, no reserved words.
-- Constants that never change are often written in UPPER_CASE (`PI`).
+### Qiymatlar va o'zgaruvchilar
+- **Qiymat** — ma'lumot bo'lagi; **o'zgaruvchi** — uni saqlaydigan nomli quti.
+- Nomlash: `camelCase`, raqam bilan boshlanmaydi, kalit so'zlar (`new`, `function`…) mumkin emas.
+- Hech qachon o'zgarmaydigan konstantalar ko'pincha KATTA_HARFDA yoziladi (`PI`).
 
-### let, const and var
-| Keyword | Reassign? | Scope    | When to use              |
-| ------- | :-------: | -------- | ------------------------ |
-| `const` |    ❌     | block    | default choice           |
-| `let`   |    ✅     | block    | value changes later      |
-| `var`   |    ✅     | function | old code only — avoid it |
+### let, const va var
+| Kalit so'z | Qayta tayinlash | Scope    | Qachon ishlataman              |
+| ---------- | :-------------: | -------- | ------------------------------ |
+| `const`    |       ❌        | block    | asosiy tanlov                  |
+| `let`      |       ✅        | block    | qiymat keyin o'zgaradigan bo'lsa |
+| `var`      |       ✅        | function | faqat eski kodda — ishlatmayman |
 
-### Data types
-- 7 primitives: `number`, `string`, `boolean`, `undefined`, `null`, `symbol`, `bigint`.
-- Arrays, objects and functions are **objects**.
-- `typeof null` returns `'object'` — a historical bug in JS.
-- **Dynamic typing:** the type belongs to the value, so a variable can hold a number now and a string later.
+### Ma'lumot turlari
+- 7 ta primitiv tur: `number`, `string`, `boolean`, `undefined`, `null`, `symbol`, `bigint`.
+- Massivlar, obyektlar va funksiyalar — **obyekt**.
+- `typeof null` → `'object'` — JS'dagi tarixiy xato.
+- **Dinamik tiplash:** tur qiymatga tegishli, o'zgaruvchiga emas — o'zgaruvchi hozir son, keyin satr saqlashi mumkin.
 
-### Operators
-- Math: `+ - * / ** %` (`%` gives the remainder).
-- Assignment: `= += -= *= /= ++ --`.
-- Comparison: `> < >= <=` → always return `true` or `false`.
-- `+` also joins strings.
+### Operatorlar
+- Matematik: `+ - * / ** %` (`%` — bo'lishdagi qoldiq).
+- Tayinlash: `= += -= *= /= ++ --`.
+- Taqqoslash: `> < >= <=` → doim `true` yoki `false` qaytaradi.
+- `+` satrlarni ham birlashtiradi.
 
-### Operator precedence
-- Order: `( )` → `**` → `* / %` → `+ -` → comparisons → `=`.
-- Math runs left → right; assignment runs right → left (`a = b = 10`).
-- When in doubt, use parentheses — or check the MDN precedence table.
+### Operatorlar ustuvorligi
+- Tartib: `( )` → `**` → `* / %` → `+ -` → taqqoslash → `=`.
+- Matematika chapdan o'ngga, tayinlash o'ngdan chapga bajariladi (`a = b = 10`).
+- Ikkilansam — qavs qo'yaman yoki MDN'dagi precedence jadvaliga qarayman.
 
-### Strings and template literals
-- Template literals use backticks: `` `I'm ${firstName}` ``.
-- Any expression can go inside `${}`.
-- Multi-line strings work without `\n`.
-- Use normal quotes for plain text, backticks when you need `${}`.
+### Satrlar va template literal'lar
+- Template literal backtick bilan yoziladi: `` `Men ${firstName}` ``.
+- `${}` ichiga istalgan ifoda yozish mumkin.
+- Ko'p qatorli matn `\n` siz ishlaydi.
+- Oddiy matn uchun qo'shtirnoq, `${}` kerak bo'lsa — backtick.
 
-## 🔧 Mistakes I made → how I fixed them
-- **CHALLENGE #1:** I mixed the two test data sets (John's height 1.76 m instead of 1.95 m), so the result was the wrong way round. Fixed by checking the test data again.
-- **BONUS:** I forgot `markHigherBMI`. A comparison like `a > b` already gives a boolean, so I just stored it in a variable.
-- **Exercise:** I created the variables but didn't log them or explain the `const`/`let` choice.
+## 🔧 Qayerda adashdim → qanday tuzatdim
+- **CHALLENGE #1:** ikki test ma'lumotini aralashtirib yubordim (John'ning bo'yi 1.95 m o'rniga 1.76 m), shuning uchun natija teskari chiqdi. Test ma'lumotini qayta tekshirib tuzatdim.
+- **BONUS:** `markHigherBMI` ni unutibman. `a > b` kabi taqqoslash o'zi boolean beradi — shuni o'zgaruvchiga saqladim.
+- **Mashq:** o'zgaruvchilarni yaratdim, lekin `console.log` qilmadim va `const`/`let` tanlovimni izohlamadim.
